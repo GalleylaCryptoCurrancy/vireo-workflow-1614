@@ -1,0 +1,10 @@
+filed: 5
+decided: 3 (R-01 duplicate, R-02 invalid, R-04 accepted)
+pending: 2 (R-03, R-05)
+alerts:
+  DUPLICATE_VERDICT R-01 x2 collapsed to one decision
+  UNKNOWN_REPORT R-99 verdict 'invalid' not in ledger
+  TITLE_ONLY 'Epsilon' verdict 'accepted' not auto-matched
+check: decided(3) + pending(2) == filed(5) PASS
+check: verdict rows(6) == matched(3) + duplicates(1) + unknown(1) + title_only(1) PASS
+report: 5 filed / 3 decided / 2 pending / 3 alerts

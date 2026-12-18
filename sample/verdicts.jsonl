@@ -1,0 +1,6 @@
+{"report_id": "R-02", "verdict": "invalid", "source": "platform-email"}
+{"report_id": "R-01", "verdict": "duplicate", "source": "platform-email"}
+{"report_id": "R-04", "verdict": "accepted", "source": "platform-email"}
+{"report_id": "R-01", "verdict": "duplicate", "source": "forwarded-copy"}
+{"report_id": "R-99", "verdict": "invalid", "source": "platform-email"}
+{"title": "Epsilon", "verdict": "accepted", "source": "platform-email"}
